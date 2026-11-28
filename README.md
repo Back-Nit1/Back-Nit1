@@ -14,15 +14,11 @@ Aircraft learn to route through contested 3D airspace with radar and moving thre
 
 In simulation, across 192 held-out sorties, the trained policy was shot down 25 times against 134 for a direct route, and reached 67.2% of objectives against 24.0%.
 
-![Four rollouts compared: untrained, trained, direct route, heuristic](https://raw.githubusercontent.com/Back-Nit1/Nitu-Personal-website/main/public/naigos/policy-comparison.webp)
-
 ### [Nomos](https://github.com/Back-Nit1/driving)
 
 What if San Francisco had no traffic lights? Autonomous cars share one MAPPO policy and work out right-of-way on the real road network. We trained on 24 agents and evaluated on more than 6,000 without retraining. In simulation, collisions per vehicle fell about 10x and rule compliance rose from 89% to 95%.
 
 A team of four. We placed top 4 and won Most Viral at the YC x HUD RL Environments Hackathon ([project page](https://www.aivalley.io/hackathons/hud-frontier-rsi-rl-environments-hackathon/projects/3b03a168-b363-460f-b062-c596177fce8a)).
-
-![Simulated fleet driving over San Francisco street imagery](https://raw.githubusercontent.com/Back-Nit1/Nitu-Personal-website/main/public/nomos/fleet-3d.webp)
 
 ### [Metis](https://github.com/Back-Nit1/Metis)
 
